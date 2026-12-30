@@ -10,3 +10,7 @@ The driver, font table format, glyph tool settings and examples are maintained i
 - Download: [Releases](https://github.com/Asdqq12316/ssd1306-oled-cn/releases/latest)
 
 The folder `单片机屏幕中文字库` is kept for reference only. If you want to display Chinese on an SSD1306 with MicroPython, start from the main repository's README.
+
+## Keywords
+
+SSD1306 Chinese font, OLED font table, glyph tool, PCtoLCD2002, MicroPython OLED, bitmap font
